@@ -1,0 +1,116 @@
+{
+    "posts": [
+        {
+            "id": 1,
+            "titulo": "Aprendiendo Programacion Web",
+            "contenido": "",
+            "autor": {
+                "nombre": "Jonathan Vergara",
+                "bio": "Desarrollador web frontend"
+            },
+            "tags": [
+                "HTML",
+                "CSS",
+                "Programacion"
+            ],
+            "estado": "archivado"
+        },
+        {
+            "id": 2,
+            "titulo": "Aprendiendo Python",
+            "contenido": "En este post veremos cómo empezar a programar con Python.",
+            "autor": {
+                "nombre": "Jonathan Vergara",
+                "bio": "Desarrollador web frontend"
+            },
+            "tags": [
+                "Python",
+                "Programacion"
+            ],
+            "estado": "archivado"
+        },
+        {
+            "id": 3,
+            "titulo": "Aprendiendo React",
+            "contenido": "En este post aprenderemos a usar react",
+            "autor": {
+                "nombre": "Jonathan Vergara",
+                "bio": "Desarrollador web frontend"
+            },
+            "tags": [
+                "HTML",
+                "CSS",
+                "JavaScript",
+                "Programacion"
+            ],
+            "estado": "archivado"
+        },
+        {
+            "id": 4,
+            "titulo": "Aprendiendo React Avanzado",
+            "contenido": "En este post aprenderemos a usar react",
+            "autor": {
+                "nombre": "Jonathan Vergara",
+                "bio": "Desarrollador web frontend"
+            },
+            "tags": [
+                "HTML",
+                "CSS",
+                "JavaScript",
+                "Programacion"
+            ],
+            "estado": "archivado"
+        },
+        {
+            "id": 5,
+            "titulo": "aprendiendo a crear",
+            "contenido": "esto es un post creado",
+            "autor": {
+                "nombre": "jonathan",
+                "bio": "soy una bio"
+            },
+            "tags": [
+                "css"
+            ],
+            "estado": "archivado"
+        },
+        {
+            "id": 6,
+            "titulo": "titulo",
+            "contenido": "contenido",
+            "autor": {
+                "nombre": "jonathan",
+                "bio": "bio"
+            },
+            "tags": [
+                "css"
+            ],
+            "estado": "archivado"
+        },
+        {
+            "id": 2312312312132,
+            "titulo": "",
+            "contenido": "",
+            "autor": {
+                "nombre": "",
+                "bio": ""
+            },
+            "tags": [],
+            "estado": "archivado"
+        },
+        {
+            "id": 44,
+            "titulo": "titulo",
+            "contenido": "contenido2",
+            "autor": {
+                "nombre": "jonathan",
+                "bio": "bio"
+            },
+            "tags": [
+                "css",
+                "html"
+            ],
+            "estado": "archivado"
+        }
+    ]
+}
